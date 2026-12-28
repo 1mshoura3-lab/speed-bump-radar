@@ -59,7 +59,7 @@
     .map-card{display:flex;flex-direction:column;min-height:560px}.layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 14px 10px}.layer{display:flex;justify-content:center;align-items:center;gap:6px;min-height:37px;padding:0 3px;border:1px solid #303931;background:#202622;color:#a6b2a9;border-radius:8px;white-space:nowrap;font-size:12px;font-weight:600}.layer .ico{width:15px;height:15px}.layer:hover{background:#29342c;color:var(--ink)}.layer[aria-pressed=true]{background:#283329;border-color:#42624c;color:#a4efbe}.layer[aria-pressed=true]::after{width:5px;height:5px;border-radius:50%;background:var(--green);content:""}.map-stage{position:relative;isolation:isolate;flex:1;min-height:382px;margin:0 12px;border-radius:10px;border:1px solid #313a32;overflow:hidden;background:#1b2520}.map-base,.map-fallback,.map-embed{position:absolute;inset:0;width:100%;height:100%}.map-fallback{z-index:-1}.map-base{background:transparent;z-index:1}.map-embed{border:0;z-index:3;background:#222a24}.map-overlay{position:absolute;z-index:5}.location-chip{inset-block-start:12px;inset-inline-start:12px;max-width:calc(100% - 76px);display:flex;align-items:center;gap:7px;background:#151c18f2;border:1px solid #3c4b40;border-radius:8px;padding:7px 9px;font-size:12px;font-weight:600;pointer-events:none}.location-chip .ico{width:15px;height:15px;color:var(--green)}.map-controls{display:flex;flex-direction:column;gap:6px;inset-inline-end:11px;inset-block-start:12px}.map-controls .icon-button{background:#161e19f5;border-color:#435145;color:#e6efe7;box-shadow:0 2px 8px #10171370}.map-controls .icon-button:hover{background:#354238}.map-controls .icon-button[aria-pressed=true]{color:var(--green);border-color:#578468}.map-controls .zoom-group{display:grid;gap:1px}.map-controls .zoom-group button:first-child{border-radius:9px 9px 3px 3px}.map-controls .zoom-group button:last-child{border-radius:3px 3px 9px 9px}.map-note{inset-inline-start:10px;inset-block-end:18px;background:#151c18e8;color:#d3e2d7;padding:5px 8px;border-radius:5px;font-size:11px;pointer-events:none}.standalone-car{top:50%;left:53%;transform:translate(-50%,-50%);z-index:2}.map-stage .leaflet-tile-pane{filter:brightness(.79) invert(1) hue-rotate(123deg) saturate(.55) brightness(.87) contrast(.86)}.map-stage[data-layer=traffic] .leaflet-tile-pane{filter:brightness(.86) invert(1) hue-rotate(157deg) saturate(.8) brightness(.9) contrast(.86)}.map-stage[data-layer=satellite] .leaflet-tile-pane{filter:brightness(.65) saturate(.85)}.map-stage .leaflet-container{font-family:var(--arabic);direction:ltr}.map-stage .leaflet-control-attribution,.map-stage .leaflet-control-scale-line{background:#151b17dc;color:#d5e3d7;border-color:#8b9e91;font-size:10px;text-shadow:none}.map-stage .leaflet-control-attribution a{color:#b9e9ca}.map-stage .leaflet-popup-content-wrapper,.map-stage .leaflet-popup-tip{background:#1f2922;color:var(--ink)}.map-stage .leaflet-popup-content{direction:rtl;text-align:right;white-space:nowrap}.car-glyph{width:38px;height:38px;display:grid;place-items:center;border:2px solid #c6fce1;border-radius:50%;color:#e5fff0;background:#217655;box-shadow:0 0 0 6px #63dca832,0 3px 9px #07130e9e}.car-glyph .ico{width:19px;height:19px;fill:none;stroke-width:1.6;transform:rotate(var(--heading,0deg))}.dest-glyph{width:32px;height:32px;display:grid;place-items:center;border:2px solid #bfdbfe;border-radius:50%;color:#eff6ff;background:#1d4ed8;box-shadow:0 3px 10px #0009}.dest-glyph .ico{width:17px;height:17px}.bump-glyph{width:31px;height:31px;display:grid;place-items:center;color:#21190d;background:var(--amber);border:2px solid #ffe0a5;border-radius:9px;box-shadow:0 3px 9px #0a100aca}.bump-glyph .ico{width:17px;height:17px;stroke-width:2.1}.bump-glyph.high{background:#ff9465;border-color:#ffc2a5}.bump-glyph.pothole{background:#ff7b69;border-color:#ffac9f}.map-foot{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:10px 15px;font-size:11px;color:var(--muted);min-height:42px}.legend{display:flex;flex-wrap:wrap;gap:5px 14px}.legend span,.map-context{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.legend .ring{width:12px;height:12px;border:1px dashed #e0a85a;background:#c7975129;border-radius:50%}.map-context{color:var(--dim)}.map-context .ico{width:13px;height:13px}.map-card.is-full{position:fixed;inset:0;z-index:30;border:none;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);background:var(--bg)}.map-card.is-full .map-stage{min-height:0}.map-card.is-full .map-foot{padding-bottom:13px}.floating-record{display:none;inset-inline-start:50%;transform:translateX(50%);inset-block-end:26px;min-height:58px;padding:0 17px;border-radius:12px;white-space:nowrap}.is-full .floating-record{display:flex}body.map-expanded{overflow:hidden}
     .sidebar{display:grid;grid-template-rows:auto 1fr;gap:13px}.instruments .card-head{padding-bottom:8px}.pause{width:34px;min-width:34px;min-height:34px}.gauge{position:relative;width:min(100% - 44px,250px);height:122px;margin:1px auto 10px;isolation:isolate}.gauge svg{width:100%;height:100%;overflow:visible}.gauge-value{position:absolute;inset-inline:0;bottom:7px;text-align:center}.gauge-value strong{display:block;font-size:47px;line-height:.96;letter-spacing:-.075em;font-weight:700;min-height:45px}.gauge-value span{font-size:11px;color:var(--muted)}.gauge-min,.gauge-max{position:absolute;font-size:9px;bottom:0;color:#8e9a91}.gauge-min{left:12px}.gauge-max{right:7px}.metric-grid{margin:0 13px 13px;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:9px;background:#1c221d}.metric{padding:8px 11px;min-width:0}.metric+.metric{border-inline-start:1px solid var(--line)}.metric-label{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:11px;white-space:nowrap}.metric-label .ico{width:14px;height:14px;color:var(--green)}.metric:first-child .metric-label .ico{color:var(--amber)}.metric strong{font-size:24px;line-height:1.1}.metric small{font-size:11px;color:var(--muted);margin-inline-start:5px}.settings .card-head{padding-bottom:8px}.settings-body{padding:0 14px 12px}.settings-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}.settings-row label{font-weight:600}.range-badge{padding:3px 8px;background:#30271b;border:1px solid #523a20;color:var(--amber);border-radius:6px;min-width:51px;text-align:center;font-size:12px}.range-control{margin:4px 0 7px}.range-control input{display:block;width:100%;height:24px;margin:1px 0 0;direction:ltr;accent-color:var(--amber);background:transparent;cursor:pointer}.range-endpoints{display:flex;justify-content:space-between;direction:ltr;font-size:10px;color:var(--dim)}.tone-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}.select{min-width:0;padding:0 8px;min-height:36px;border:1px solid #364137;border-radius:8px;background:#202622;color:var(--ink);font-size:12px}.test-tone{min-height:36px;color:var(--amber);background:#2c251b;border-color:#513d24;font-size:12px;padding-inline:8px}.test-tone:hover{background:#3b2e1c;border-color:#99632d}.low-note{display:flex;align-items:center;gap:6px;margin-top:8px;color:var(--muted);font-size:11px}.low-note .ico{width:13px;height:13px}.low-note[data-on=true]{color:var(--green)}
     .records{margin-top:16px}.records-tools{display:flex;gap:7px}.records-tools .button{font-size:12px;min-height:36px}.records-tools .ico{width:15px;height:15px}.record-empty{margin:0 14px 14px;border:1px dashed #354139;border-radius:10px;background:#191f1b;padding:14px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}.record-empty .ico{width:18px;height:18px;color:var(--dim)}.record-table{padding:0;margin:0 14px 12px;list-style:none}.record-row{display:grid;grid-template-columns:minmax(135px,1fr) minmax(125px,170px) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0}.record-title{display:flex;align-items:center;gap:9px;min-width:0}.record-title .bump-glyph{width:27px;height:27px;flex:none;border-width:1px;box-shadow:none}.record-title strong{display:block;font-size:13px}.record-title small{display:block;color:var(--muted);font-size:11px}.record-actions{display:flex;gap:6px}.record-actions button{min-width:38px;width:38px;min-height:38px}.record-actions .delete{color:var(--red)}.footer{display:flex;justify-content:space-between;gap:12px;color:var(--dim);font-size:11px;margin-top:12px}
-    .dock{position:fixed;inset-inline:0;bottom:0;z-index:12;background:#141816f7;border-top:1px solid #343b32;padding:10px 0 calc(11px + env(safe-area-inset-bottom));box-shadow:0 -8px 35px #0b0f0d55}.dock-inner{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(295px,1fr);gap:16px}.record-button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;border:1px solid #ffce83;background:var(--amber);color:#251908;border-radius:11px;font-size:21px;font-weight:700;box-shadow:inset 0 -3px #d685276e;touch-action:manipulation}.record-button:hover{background:#ffc269}.record-button:active{transform:translateY(1px);background:#f3a334}.record-button .ico{width:24px;height:24px;stroke-width:2.15}.dock-options{display:flex;flex-direction:column;justify-content:center;gap:5px}.dock-options>span{font-size:11px;color:var(--muted)}.severity{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.severity button{min-height:35px;white-space:nowrap;padding:0 4px;border-radius:7px;border:1px solid #353e36;background:#212722;color:#b8c1b8;font-size:12px;font-weight:600}.severity button[aria-pressed=true]{background:#352a1c;color:var(--amber);border-color:#674b29}.severity button:hover{border-color:#8a6b43}.alert{position:fixed;z-index:35;inset-inline-start:50%;transform:translateX(50%);bottom:calc(var(--dock) + env(safe-area-inset-bottom) + 8px);width:min(100% - 24px,620px);border-radius:13px;border:2px solid #ffc170;background:#3a2816;color:#fff1d4;box-shadow:0 9px 34px #0b0a08a0;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:13px;padding:10px 14px;pointer-events:none}.alert[data-urgent=true]{border-color:#ff8d76;background:#39231e}.alert .ico{width:31px;height:31px;color:var(--amber)}.alert[data-urgent=true] .ico{color:var(--red)}.alert strong{font-size:20px;line-height:1.15;display:block}.alert p{font-size:12px;color:#ebcaaa}.alert-distance{font-size:34px;line-height:1}.alert-distance small{font:600 12px var(--arabic);margin-inline-start:3px}.toast{position:fixed;z-index:40;inset-inline-start:18px;inset-block-start:calc(12px + env(safe-area-inset-top));max-width:min(410px,100% - 36px);background:#23352b;border:1px solid #45614e;border-radius:10px;color:var(--ink);padding:10px 14px;box-shadow:0 8px 24px #0006;font-size:13px;pointer-events:none}.toast[data-error=true]{background:#352719;border-color:#755338}.dialog{width:min(440px,100% - 28px);border:1px solid #46534a;border-radius:14px;background:#1b221d;color:var(--ink);padding:19px}.dialog::backdrop{background:#09100cbb}.dialog h2{font-size:21px}.dialog p{color:var(--muted);margin:8px 0 14px}.dialog .dialog-actions{display:flex;justify-content:end;gap:7px}.dialog .danger{color:var(--red);border-color:#70473e}.wake-video{position:fixed;bottom:0;left:0;width:2px;height:2px;z-index:2;opacity:.05;pointer-events:none}
+    .dock{position:fixed;inset-inline:0;bottom:0;z-index:12;background:#141816f7;border-top:1px solid #343b32;padding:10px 0 calc(11px + env(safe-area-inset-bottom));box-shadow:0 -8px 35px #0b0f0d55}.dock-inner{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(295px,1fr);gap:16px}.record-button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;border:1px solid #ffce83;background:var(--amber);color:#251908;border-radius:11px;font-size:21px;font-weight:700;box-shadow:inset 0 -3px #d685276e;touch-action:manipulation}.record-button:hover{background:#ffc269}.record-button:active{transform:translateY(1px);background:#f3a334}.record-button .ico{width:24px;height:24px;stroke-width:2.15}.dock-options{display:flex;flex-direction:column;justify-content:center;gap:5px}.dock-options>span{font-size:11px;color:var(--muted)}.severity{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.severity button{min-height:35px;white-space:nowrap;padding:0 4px;border-radius:7px;border:1px solid #353e36;background:#212722;color:#b8c1b8;font-size:12px;font-weight:600}.severity button[aria-pressed=true]{background:#352a1c;color:var(--amber);border-color:#674b29}.severity button:hover{border-color:#8a6b43}.alert{position:fixed;z-index:35;inset-inline-start:50%;transform:translateX(50%);bottom:calc(var(--dock) + env(safe-area-inset-bottom) + 8px);width:min(100% - 24px,620px);border-radius:13px;border:2px solid #ffc170;background:#3a2816;color:#fff1d4;box-shadow:0 9px 34px #0b0a08a0;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:13px;padding:10px 14px;pointer-events:none}.alert[data-urgent=true]{border-color:#ff8d76;background:#39231e}.alert .ico{width:31px;height:31px;color:var(--amber)}.alert[data-urgent=true] .ico{color:var(--red)}.alert strong{font-size:20px;line-height:1.15;display:block}.alert p{font-size:12px;color:#ebcaaa}.alert-distance{font-size:34px;line-height:1}.alert-distance small{font:600 12px var(--arabic);margin-inline-start:3px}.toast{position:fixed;z-index:40;inset-inline-start:18px;inset-block-start:calc(12px + env(safe-area-inset-top));max-width:min(430px,100% - 36px);display:flex;align-items:center;gap:10px;background:#23352b;border:1px solid #45614e;border-radius:10px;color:var(--ink);padding:10px 14px;box-shadow:0 8px 24px #0006;font-size:13px;pointer-events:auto}.toast[data-error=true]{background:#352719;border-color:#755338}.toast-undo{background:#3a2d1b;border:1px solid #8a6432;color:var(--amber);border-radius:7px;padding:4px 10px;min-height:30px;font-size:12px;font-weight:700;white-space:nowrap}.toast-undo:hover{background:#4d3b22}.toggle-row{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}.toggle{width:18px;height:18px;accent-color:var(--amber);cursor:pointer;flex:none}.dialog{width:min(440px,100% - 28px);border:1px solid #46534a;border-radius:14px;background:#1b221d;color:var(--ink);padding:19px}.dialog::backdrop{background:#09100cbb}.dialog h2{font-size:21px}.dialog p{color:var(--muted);margin:8px 0 14px}.dialog .dialog-actions{display:flex;justify-content:end;gap:7px}.dialog .danger{color:var(--red);border-color:#70473e}.wake-video{position:fixed;bottom:0;left:0;width:2px;height:2px;z-index:2;opacity:.05;pointer-events:none}
     .settings .wake-note{padding-top:9px;margin-top:9px;border-top:1px solid var(--line);align-items:start}.wake-note .ico{margin-top:2px}.map-stage .floating-record{display:none}.map-card.is-full .floating-record{display:flex}body.map-expanded .alert{bottom:calc(132px + env(safe-area-inset-bottom))}.map-stage.has-leaflet .sketch-signals{display:none}
     @media(max-width:960px){.wrap{width:calc(100% - 42px)}.dashboard,.dock-inner{grid-template-columns:minmax(0,1.8fr) minmax(266px,1fr);gap:12px}.layer{font-size:11px;gap:4px}.layer .ico{width:13px;height:13px}.layers{gap:4px;margin-inline:11px}.map-context{display:none}}
     @media(max-width:720px){:root{--dock:111px}.wrap{width:calc(100% - 24px)}.top-inner{min-height:58px}.brand-name{font-size:17px}.brand-mark{width:37px;height:37px}.brand-mark .ico{width:24px;height:24px}.brand{gap:8px}.brand-sub{font-size:8px;margin-top:4px}.top-actions{gap:6px}.top-actions .pill{min-height:30px;padding-inline:8px;font-size:11px}.install-button{min-height:34px;width:36px;padding:0}.install-button span{display:none}.intro{display:grid;gap:12px;margin-block:16px 12px}.intro h1{font-size:34px}.intro p{font-size:13px}.mode-block{min-width:0;width:100%}.mode-label{display:none}.segmented button{min-height:37px}.dashboard{grid-template-columns:1fr;gap:12px}.map-card{min-height:0}.map-stage{height:clamp(290px,50svh,385px);min-height:0;flex:auto}.map-card.is-full .map-stage{height:auto;flex:1}.map-foot{min-height:38px;padding-block:7px}.sidebar{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:9px}.card-head{padding:11px 11px 9px}.section-title{gap:6px}.section-title h2{font-size:16px}.section-title p{font-size:11px}.section-icon{width:30px;height:30px}.section-icon .ico{width:16px;height:16px}.dock{padding-top:6px;padding-bottom:calc(7px + env(safe-area-inset-bottom))}.dock-inner{grid-template-columns:1fr;gap:5px}.dock-options{grid-row:1;display:block}.dock-options>span{display:none}.severity button{min-height:34px;font-size:11px}.dock .record-button{min-height:57px;font-size:20px}.dock .record-button .ico{width:22px;height:22px}.records{margin-top:12px}.record-row{grid-template-columns:minmax(110px,1fr) minmax(77px,105px) auto;gap:6px}.footer{display:block}.footer span{display:block}.map-controls .icon-button{min-height:39px;width:39px;min-width:39px}}
@@ -155,7 +155,7 @@
           <span class="map-overlay map-note" id="map-note" hidden></span>
           <button type="button" class="map-overlay record-button floating-record" data-record><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg><span>سجّل مطب هنا الآن!</span></button>
         </div>
-        <div class="map-foot"><div class="legend"><span><i class="dot green"></i>السيارة</span><span><i class="dot blue"></i>مسار الوجهة</span><span><i class="dot amber"></i>موقع مطب</span><span><i class="ring"></i>نطاق التنبيه</span></div><span class="map-context"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg><span id="map-context">اضغط على الخريطة لتحديد وجهة</span></span></div>
+        <div class="map-foot"><div class="legend"><span><i class="dot green"></i>السيارة</span><span><i class="dot blue"></i>مسار الوجهة</span><span><i class="dot amber"></i>موقع مطب</span><span><i class="ring"></i>نطاق التنبيه</span></div><span class="map-context"><svg class="ico" aria-hidden="true"><use href="#i-route"/></svg><span id="map-context">اضغط مطولاً على الخريطة لتحديد وجهة</span></span></div>
       </section>
       <aside class="sidebar" aria-label="عدادات القيادة وإعدادات التنبيه">
         <section class="card instruments" aria-labelledby="speed-title">
@@ -168,6 +168,8 @@
           <div class="settings-body">
             <div class="settings-row"><label for="radius">نطاق التنبيه</label><output class="range-badge" for="radius"><bdi id="radius-value" class="num">80</bdi> م</output></div>
             <div class="range-control"><input id="radius" type="range" min="40" max="250" step="5" value="80"><div class="range-endpoints"><span><bdi class="num">40</bdi> م</span><span><bdi class="num">250</bdi> م</span></div></div>
+            <div class="settings-row toggle-row"><label for="dynamic-radius">تنبيه ذكي حسب السرعة</label><input id="dynamic-radius" class="toggle" type="checkbox" checked></div>
+            <div class="low-note" id="dynamic-note" style="margin-top:4px;margin-bottom:8px">يزيد المدى تلقائياً عند السرعات العالية</div>
             <div class="tone-row"><label for="tone" class="sr-only">نوع الرنة</label><select class="select" id="tone"><option value="bell">جرس واضح</option><option value="radar">رنة رادار متتالية</option><option value="soft">نغمة هادئة</option></select><button class="button test-tone" type="button" id="test-tone"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg>جرّب الرنة</button></div>
             <div class="low-note" id="sound-note" data-on="false"><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg><span id="audio-status" role="status">جرّب الرنة لتفعيل الصوت قبل القيادة</span></div>
             <div class="low-note wake-note"><svg class="ico" aria-hidden="true"><use href="#i-screen"/></svg><span id="wake-status">إبقاء الشاشة نشطة متاح في وضع القيادة الحقيقية.</span></div>
@@ -185,7 +187,7 @@
   <div class="dock"><div class="dock-inner wrap"><button class="record-button" type="button" data-record><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg><span>سجّل مطب هنا الآن!</span></button><div class="dock-options"><span id="severity-label">نوع المطب عند التسجيل</span><div class="severity" role="group" aria-labelledby="severity-label"><button type="button" data-severity="normal" aria-pressed="true">عادي</button><button type="button" data-severity="high" aria-pressed="false">عالٍ جداً</button><button type="button" data-severity="pothole" aria-pressed="false">حفرة</button></div></div></div></div>
   <aside class="alert" id="alert" hidden><svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg><div><strong id="alert-title"></strong><p id="alert-detail"></p></div><div class="alert-distance"><bdi class="num" id="alert-distance"></bdi><small>م</small></div></aside>
   <div class="sr-only" id="alert-announcement" aria-live="assertive"></div>
-  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="toast" id="toast" role="status" hidden><span id="toast-msg"></span><button class="toast-undo" id="toast-undo" type="button" hidden>تراجع</button></div>
   <dialog class="dialog" id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">أضف الرادار إلى شاشتك الرئيسية</h2><p><strong>iPhone:</strong> افتح الصفحة في سفاري، واضغط على مشاركة ثم «إضافة إلى الشاشة الرئيسية».</p><p><strong>Android:</strong> افتح قائمة كروم، واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p><form method="dialog" class="dialog-actions"><button class="button" type="submit">تم</button></form></dialog>
   <dialog class="dialog" id="delete-dialog" aria-labelledby="delete-title"><h2 id="delete-title">حذف هذه العلامة؟</h2><p>ستُزال من الخريطة ولن يصدر تنبيه عند المرور بها.</p><form method="dialog" class="dialog-actions"><button class="button" value="cancel" autofocus type="submit">إلغاء</button><button class="button danger" value="delete" type="submit">حذف العلامة</button></form></dialog>
   <script>
@@ -221,6 +223,22 @@
         const firstLat = rad(first.lat), secondLat = rad(second.lat), east = rad(second.lng-first.lng);
         return (deg(Math.atan2(Math.sin(east)*Math.cos(secondLat),Math.cos(firstLat)*Math.sin(secondLat)-Math.sin(firstLat)*Math.cos(secondLat)*Math.cos(east)))+360)%360;
       }
+      function angleDiff(a,b) {
+        const diff = Math.abs(a-b)%360;
+        return diff > 180 ? 360-diff : diff;
+      }
+      function distanceToSegment(point,start,end) {
+        const cosLat = Math.cos(rad(point.lat));
+        const toX = lng => rad(lng-point.lng)*6371000*cosLat;
+        const toY = lat => rad(lat-point.lat)*6371000;
+        const x1 = toX(start.lng), y1 = toY(start.lat);
+        const x2 = toX(end.lng), y2 = toY(end.lat);
+        const dx = x2-x1, dy = y2-y1;
+        const lenSq = dx*dx + dy*dy;
+        if (lenSq === 0) return Math.hypot(x1,y1);
+        const t = limited(-(x1*dx + y1*dy)/lenSq,0,1);
+        return Math.hypot(x1 + t*dx,y1 + t*dy);
+      }
       const route = ROAD.slice(1).map(([lat,lng],index) => {
         const start = {lat:ROAD[index][0],lng:ROAD[index][1]};
         const end = {lat,lng};
@@ -250,21 +268,41 @@
       const prefs = read(SETTINGS,{});
       const state = {
         mode:'sim', position:null, lastFix:0, radius:Number.isFinite(prefs.radius)?limited(prefs.radius,40,250):80,
+        dynamicRadius:prefs.dynamicRadius !== false,
         tone:exists(TONES,prefs.tone)?prefs.tone:'bell', severity:exists(TYPES,prefs.severity)?prefs.severity:'normal',
         records:Array.isArray(stored)?[...new Map(stored.filter(validRecord).map(item=>[item.id,item])).values()].slice(0,RECORD_LIMIT):[],
         alerts:new Map(), alertTarget:null, watch:null, simOffset:0, simAt:0, paused:false, following:false, layer:'streets',
-        audio:null, lastTone:0, pending:false, toastTimer:0, embedAt:0, embedPoint:null, gpsIssue:null,
+        audio:null, lastTone:0, pending:false, toastTimer:0, toastUndo:null, embedAt:0, embedPoint:null, gpsIssue:null,
         wake:null, wakePending:false, wakeFallback:null, wakeEpoch:0, session:0, install:null, deleteId:null,
-        map:null, tiles:null, markers:null, car:null, track:null, tileReady:false, didCenterLive:false,
-        dest:null, navLine:null, navHalo:null, destMarker:null, navCoords:[], lastRerouteAt:0, lastReroutePos:null
+        map:null, tiles:null, markers:null, car:null, track:null, tileReady:false, tileErrors:0, osmFallback:false, didCenterLive:false,
+        dest:null, navLine:null, navHalo:null, destMarker:null, navCoords:[], lastRerouteAt:0, lastReroutePos:null, longPressAt:0
       };
-      function toast(message,error=false) {
+      function effectiveRadius() {
+        const speed = state.position?.speed;
+        if (!state.dynamicRadius || !Number.isFinite(speed) || speed <= 40) return state.radius;
+        return limited(Math.round(state.radius + (speed - 40) * 1.6), state.radius, 280);
+      }
+      function updateDynamicNote() {
+        const note = byId('dynamic-note');
+        if (!note) return;
+        const active = effectiveRadius();
+        if (!state.dynamicRadius) { note.textContent = 'معطّل · يستخدم المدى الثابت المختار'; note.dataset.on = 'false'; }
+        else if (active > state.radius) { note.textContent = `المدى النشط الآن: ${active} م حسب السرعة`; note.dataset.on = 'true'; }
+        else { note.textContent = 'يزيد المدى تلقائياً عند السرعات الأعلى من 40 كم/س'; note.dataset.on = 'false'; }
+      }
+      function toast(message,error=false,undo=null) {
         const element = byId('toast');
-        element.textContent = message; element.dataset.error = error; element.hidden = false;
-        clearTimeout(state.toastTimer); state.toastTimer = setTimeout(() => { element.hidden = true; },3400);
+        const undoBtn = byId('toast-undo');
+        byId('toast-msg').textContent = message;
+        element.dataset.error = error;
+        state.toastUndo = typeof undo === 'function' ? undo : null;
+        undoBtn.hidden = !state.toastUndo;
+        element.hidden = false;
+        clearTimeout(state.toastTimer);
+        state.toastTimer = setTimeout(() => { element.hidden = true; state.toastUndo = null; undoBtn.hidden = true; }, state.toastUndo ? 7500 : 3400);
       }
       function savePrefs() {
-        try { localStorage.setItem(SETTINGS,JSON.stringify({radius:state.radius,tone:state.tone,severity:state.severity})); }
+        try { localStorage.setItem(SETTINGS,JSON.stringify({radius:state.radius,dynamicRadius:state.dynamicRadius,tone:state.tone,severity:state.severity})); }
         catch { toast('لم يتمكن المتصفح من حفظ إعداداتك.',true); }
       }
       function saveRecords(records) {
@@ -295,9 +333,35 @@
         L.control.scale({imperial:false,position:'bottomleft',maxWidth:90}).addTo(map);
         state.markers = L.layerGroup().addTo(map);
         map.on('dragstart',() => toggleFollow(false));
-        map.on('click', e => {
-          setDestination(e.latlng.lat, e.latlng.lng, `نقطة محددة (${e.latlng.lat.toFixed(4)}, ${e.latlng.lng.toFixed(4)})`);
+        const triggerDestAt = latlng => {
+          state.longPressAt = Date.now();
+          setDestination(latlng.lat, latlng.lng, `نقطة محددة (${latlng.lat.toFixed(4)}, ${latlng.lng.toFixed(4)})`);
+          try { navigator.vibrate?.([35]); } catch {}
+        };
+        map.on('contextmenu', e => {
+          if (Date.now() - state.longPressAt < 700) return;
+          triggerDestAt(e.latlng);
         });
+        const mapEl = map.getContainer();
+        let holdTimer = 0, holdOrigin = null;
+        const cancelHold = () => { clearTimeout(holdTimer); holdTimer = 0; holdOrigin = null; };
+        mapEl.addEventListener('pointerdown', e => {
+          if (e.button && e.button !== 0) return;
+          if (e.target.closest('.leaflet-marker-icon, .leaflet-popup, .leaflet-control')) return;
+          cancelHold();
+          holdOrigin = { x: e.clientX, y: e.clientY };
+          const rect = mapEl.getBoundingClientRect();
+          const pt = L.point(e.clientX - rect.left, e.clientY - rect.top);
+          holdTimer = setTimeout(() => {
+            holdTimer = 0; holdOrigin = null;
+            triggerDestAt(map.containerPointToLatLng(pt));
+          }, 550);
+        }, { passive: true });
+        mapEl.addEventListener('pointermove', e => {
+          if (holdOrigin && Math.hypot(e.clientX - holdOrigin.x, e.clientY - holdOrigin.y) > 10) cancelHold();
+        }, { passive: true });
+        mapEl.addEventListener('pointerup', cancelHold, { passive: true });
+        mapEl.addEventListener('pointercancel', cancelHold, { passive: true });
         state.track = L.polyline(ROAD,{color:'#a4edc0',opacity:.83,weight:2.5,dashArray:'4 7',interactive:false});
         map.setView(state.mode==='live' && state.position?coordinates(state.position):CAIRO_CENTER,CAIRO_ZOOM);
         if (state.mode === 'sim') state.track.addTo(map);
@@ -306,6 +370,35 @@
       function showFallback(message) {
         byId('map-note').textContent = message;
         byId('map-note').hidden = false;
+      }
+      function attachTiles(layer,useOsm=false) {
+        if (state.tiles) state.map.removeLayer(state.tiles);
+        state.tileReady = false;
+        state.tileErrors = 0;
+        state.osmFallback = useOsm;
+        const url = useOsm
+          ? 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+          : `https://mt1.google.com/vt/lyrs=${LAYERS[layer]}&hl=ar&x={x}&y={y}&z={z}`;
+        const options = useOsm
+          ? { maxZoom: 19, attribution: '© OpenStreetMap', keepBuffer: 2 }
+          : { maxZoom: 20, attribution: '© Google', keepBuffer: 2 };
+        const tiles = state.tiles = L.tileLayer(url, options);
+        tiles.on('tileload',() => {
+          if (tiles !== state.tiles || state.layer === 'embed') return;
+          state.tileReady = true;
+          if (!useOsm) byId('map-note').hidden = true;
+        });
+        tiles.on('tileerror',() => {
+          if (tiles !== state.tiles || state.layer === 'embed') return;
+          state.tileErrors++;
+          if (!state.tileReady && !useOsm && state.tileErrors >= 4) {
+            showFallback('تم التحويل تلقائياً لخريطة OpenStreetMap البديلة');
+            attachTiles(layer, true);
+          } else if (!state.tileReady && useOsm) {
+            showFallback('تعذّر تحميل صور الخريطة · يعمل الرادار والـ GPS بدون إنترنت');
+          }
+        });
+        tiles.addTo(state.map);
       }
       function setLayer(layer) {
         if (layer !== 'embed' && !exists(LAYERS,layer)) return;
@@ -319,15 +412,10 @@
         byId('fallback-car').hidden = embedded || Boolean(state.map) || state.mode !== 'sim';
         byId('map-note').hidden = true;
         if (embedded) { syncEmbed(true); return; }
-        byId('map-context').textContent = state.dest ? 'اضغط أي مكان لتغيير الوجهة' : 'اضغط على الخريطة لتحديد وجهة';
+        byId('map-context').textContent = state.dest ? 'اضغط مطولاً لتغيير الوجهة' : 'اضغط مطولاً على الخريطة لتحديد وجهة';
         if (byId('embed').hasAttribute('src')) byId('embed').removeAttribute('src');
         if (!state.map) { showFallback('الخريطة غير متاحة'); return; }
-        if (state.tiles) state.map.removeLayer(state.tiles);
-        state.tileReady = false;
-        const tiles = state.tiles = L.tileLayer(`https://mt1.google.com/vt/lyrs=${LAYERS[layer]}&hl=ar&x={x}&y={y}&z={z}`,{maxZoom:20,attribution:'© Google',keepBuffer:2});
-        tiles.on('tileload',() => { if (tiles === state.tiles && state.layer !== 'embed') { state.tileReady = true; byId('map-note').hidden = true; } });
-        tiles.on('tileerror',() => { if (tiles === state.tiles && state.layer !== 'embed' && !state.tileReady) showFallback('تعذّر تحميل طبقة الخريطة'); });
-        tiles.addTo(state.map);
+        attachTiles(layer, false);
         requestAnimationFrame(() => state.map.invalidateSize({pan:false}));
       }
       function syncEmbed(force=false,point=state.position) {
@@ -371,7 +459,10 @@
             const row = document.createElement('button');
             row.type = 'button';
             row.className = 'nav-result';
-            row.innerHTML = `${icon('pin')}<span>${item.display_name}</span>`;
+            row.innerHTML = icon('pin');
+            const label = document.createElement('span');
+            label.textContent = item.display_name;
+            row.append(label);
             row.onclick = () => {
               box.hidden = true;
               const shortName = item.display_name.split('،')[0] || item.display_name.split(',')[0];
@@ -392,7 +483,7 @@
         byId('dest-name').textContent = name;
         byId('nav-summary').hidden = false;
         byId('nav-clear-btn').hidden = false;
-        byId('map-context').textContent = 'اضغط أي مكان لتغيير الوجهة';
+        byId('map-context').textContent = 'اضغط مطولاً لتغيير الوجهة';
         if (state.map) {
           if (state.destMarker) state.destMarker.remove();
           state.destMarker = L.marker([lat, lng], {
@@ -444,7 +535,16 @@
         const bumps = activeBumps();
         let count = 0;
         for (const bump of bumps) {
-          const onRoute = state.navCoords.some(([lat, lng]) => distance(bump, { lat, lng }) <= 45);
+          let onRoute = false;
+          if (state.navCoords.length === 1) {
+            onRoute = distance(bump, { lat: state.navCoords[0][0], lng: state.navCoords[0][1] }) <= 45;
+          } else {
+            for (let i = 0; i < state.navCoords.length - 1; i++) {
+              const s = { lat: state.navCoords[i][0], lng: state.navCoords[i][1] };
+              const e = { lat: state.navCoords[i + 1][0], lng: state.navCoords[i + 1][1] };
+              if (distanceToSegment(bump, s, e) <= 45) { onRoute = true; break; }
+            }
+          }
           if (onRoute) count++;
         }
         byId('route-bumps-count').textContent = count > 0
@@ -462,7 +562,7 @@
         byId('nav-clear-btn').hidden = true;
         byId('nav-results').hidden = true;
         byId('dest-input').value = '';
-        byId('map-context').textContent = 'اضغط على الخريطة لتحديد وجهة';
+        byId('map-context').textContent = 'اضغط مطولاً على الخريطة لتحديد وجهة';
         if (state.layer === 'embed') syncEmbed(true);
         toast('تم إنهاء الملاحة.');
       }
@@ -555,20 +655,27 @@
       }
       function updateAlerts() {
         const position = state.position;
-        const usable = position && (state.mode === 'sim' || (Date.now()-state.lastFix <= MAX_FIX_AGE && position.accuracy <= Math.max(55,state.radius)));
+        const radius = effectiveRadius();
+        updateDynamicNote();
+        const usable = position && (state.mode === 'sim' || (Date.now()-state.lastFix <= MAX_FIX_AGE && position.accuracy <= Math.max(55,radius)));
+        const hasHeading = Boolean(position && Number.isFinite(position.heading) && (state.mode === 'sim' || (Number.isFinite(position.speed) && position.speed >= 6)));
         let nearest = Infinity, warning = null, pending = null;
         const clock = Date.now();
         if (position) for (const bump of activeBumps()) {
           const meters = distance(position,bump);
           nearest = Math.min(nearest,meters);
           if (!usable || (state.paused && state.mode === 'sim')) continue;
-          const latch = state.alerts.get(bump.id) || {inside:false,last:-Infinity,suppress:false};
+          const latch = state.alerts.get(bump.id) || {inside:false,last:-Infinity,suppress:false,passed:false,minDist:Infinity};
           const band = Math.max(12,Math.min(35,position.accuracy/2));
-          if (meters > state.radius+band) { latch.inside = false; latch.suppress = false; }
-          if (meters <= state.radius) {
-            if (!latch.suppress && (!warning || meters < warning.meters)) warning = {bump,meters};
-            if (!latch.inside && !latch.suppress && clock-latch.last >= ALERT_COOLDOWN && (!pending || meters < pending.meters)) pending = {bump,meters,latch};
-            if (latch.suppress) latch.inside = true;
+          if (meters > radius+band) { latch.inside = false; latch.suppress = false; latch.passed = false; latch.minDist = Infinity; }
+          if (meters <= radius) {
+            if (meters < latch.minDist) latch.minDist = meters;
+            const behind = hasHeading && angleDiff(position.heading, bearing(position, bump)) > 105;
+            const receding = latch.minDist < Infinity && meters > latch.minDist + 10;
+            if (behind && (receding || meters > 14)) latch.passed = true;
+            if (!latch.suppress && !latch.passed && (!warning || meters < warning.meters)) warning = {bump,meters};
+            if (!latch.inside && !latch.suppress && !latch.passed && clock-latch.last >= ALERT_COOLDOWN && (!pending || meters < pending.meters)) pending = {bump,meters,latch};
+            if (latch.suppress || latch.passed) latch.inside = true;
           }
           state.alerts.set(bump.id,latch);
         }
@@ -716,7 +823,7 @@
         const sim = mode==='sim';
         byId('pause').hidden = !sim;
         byId('map-location').textContent = sim?'القاهرة، مصر':'بانتظار الموقع';
-        byId('map-subtitle').textContent = 'اكتب وجهتك أو اضغط على الخريطة لرسم المسار';
+        byId('map-subtitle').textContent = 'اكتب وجهتك أو اضغط مطولاً على الخريطة لرسم المسار';
         byId('map-fallback').style.visibility = sim?'visible':'hidden';
         byId('driving-context').textContent = sim?(state.paused?'المحاكاة متوقفة مؤقتاً':'تحديث مباشر للمحاكاة'):'بانتظار إشارة GPS';
         if (state.map) { if (sim) { state.track.addTo(state.map); if (!state.dest) state.map.setView(CAIRO_CENTER,CAIRO_ZOOM); } else state.track.remove(); }
@@ -731,9 +838,15 @@
       function storePosition(position,mode,type) {
         if (state.records.length >= RECORD_LIMIT) { toast('بلغت الحد الأقصى للعلامات.',true); return; }
         const record = {id:uid(),lat:position.lat,lng:position.lng,timestamp:Date.now(),type,mode};
-        state.alerts.set(record.id,{inside:true,last:-Infinity,suppress:true});
+        state.alerts.set(record.id,{inside:true,last:-Infinity,suppress:true,passed:true,minDist:0});
         if (!saveRecords([record,...state.records])) { state.alerts.delete(record.id); return; }
-        toast(mode==='sim'?'تم تسجيل العلامة التدريبية.':'تم تسجيل العلامة وحفظ موقعها على هذا الجهاز.');
+        const undo = () => {
+          if (saveRecords(state.records.filter(item => item.id !== record.id))) {
+            state.alerts.delete(record.id);
+            toast('تم التراجع وحذف العلامة.');
+          }
+        };
+        toast(mode==='sim'?'تم تسجيل العلامة التدريبية.':'تم تسجيل العلامة على هذا الجهاز.',false,undo);
       }
       function recordHere() {
         if (state.pending) return;
@@ -825,6 +938,16 @@
       byId('radius-value').textContent = state.radius;
       byId('radius').addEventListener('input',event => { state.radius=Number(event.target.value); byId('radius-value').textContent=state.radius; drawBumps(); updateAlerts(); });
       byId('radius').addEventListener('change',savePrefs);
+      byId('dynamic-radius').checked = state.dynamicRadius;
+      byId('dynamic-radius').addEventListener('change',event => { state.dynamicRadius = event.target.checked; savePrefs(); updateAlerts(); });
+      byId('toast-undo').addEventListener('click',() => {
+        const action = state.toastUndo;
+        state.toastUndo = null;
+        byId('toast-undo').hidden = true;
+        clearTimeout(state.toastTimer);
+        if (action) action();
+      });
+      document.addEventListener('pointerdown',() => { void unlockAudio(); },{ once:true, passive:true });
       byId('tone').value = state.tone;
       byId('tone').addEventListener('change',event=>{ state.tone=event.target.value; savePrefs(); });
       all('[data-severity]').forEach(button=>button.setAttribute('aria-pressed',button.dataset.severity===state.severity));
@@ -868,6 +991,9 @@
       window.addEventListener('pagehide',() => { if (state.watch!==null) { navigator.geolocation.clearWatch(state.watch); state.watch=null; } stopWake(); });
       window.addEventListener('pageshow',event => { if (event.persisted && state.mode==='live') { if (state.watch===null) startWatch(); void ensureWake(); } });
       byId('leaflet-script').addEventListener('load',initMap,{once:true});
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
       initMap(); renderRecords(); setMode('sim',true);
       setInterval(() => {
         if (document.hidden) return;
